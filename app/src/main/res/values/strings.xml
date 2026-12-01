@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Yesmin AI</string>
+    <string name="status_online">Online • Gemini Brain Active</string>
+    <string name="status_api_required">API Key Required</string>
+    <string name="input_placeholder">Kuch pucho ya command do, jaan…</string>
+    <string name="settings_title">Gemini Brain &amp; Yesmin Settings</string>
+    <string name="device_bridge_title">Action Log / Device Bridge</string>
+</resources>
